@@ -1,0 +1,229 @@
+.agendamento {
+  padding: 100px 5%;
+  background-color: var(--dark);
+}
+
+.agendamento .section-header h2 { color: var(--white); }
+.agendamento .section-header p { color: rgba(202, 186, 156, 0.65); }
+
+.agendamento-inner {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.ag-info {
+  text-align: center;
+  color: rgba(202, 186, 156, 0.6);
+  padding: 2rem;
+}
+
+.ag-erro { color: #e07070; }
+
+/* Datas */
+.ag-datas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.ag-data-btn {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(202,186,156,0.15);
+  border-radius: 8px;
+  padding: 0.65rem 1.1rem;
+  cursor: pointer;
+  color: var(--beige);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  transition: border-color 0.2s, background 0.2s;
+  font-family: 'Inter', sans-serif;
+}
+
+.ag-data-btn:hover {
+  border-color: rgba(138,98,64,0.5);
+  background: rgba(255,255,255,0.07);
+}
+
+.ag-data-btn.ativa {
+  border-color: var(--brown);
+  background: rgba(138,98,64,0.15);
+}
+
+.ag-data-dia { font-size: 1rem; font-weight: 600; }
+.ag-data-ano { font-size: 0.72rem; color: rgba(202,186,156,0.5); }
+
+/* Horários */
+.ag-horarios { margin-bottom: 2rem; }
+
+.ag-horarios-label {
+  font-size: 0.82rem;
+  color: rgba(202,186,156,0.6);
+  margin-bottom: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.ag-horarios-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.ag-horario-btn {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(202,186,156,0.15);
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  color: var(--beige);
+  font-size: 0.9rem;
+  font-family: 'Inter', sans-serif;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.ag-horario-btn:hover {
+  border-color: rgba(138,98,64,0.5);
+  background: rgba(255,255,255,0.07);
+}
+
+.ag-horario-btn.ativo {
+  border-color: var(--brown);
+  background: rgba(138,98,64,0.15);
+  color: var(--white);
+}
+
+.ag-avancar {
+  display: block;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.ag-avancar:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none !important;
+}
+
+/* Resumo do horário selecionado */
+.ag-resumo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(138,98,64,0.12);
+  border: 1px solid rgba(138,98,64,0.3);
+  border-radius: 8px;
+  padding: 0.85rem 1.2rem;
+  color: var(--beige);
+  font-size: 0.95rem;
+  margin-bottom: 1.8rem;
+  flex-wrap: wrap;
+}
+
+.ag-voltar {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: rgba(202,186,156,0.55);
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-family: 'Inter', sans-serif;
+  transition: color 0.2s;
+}
+
+.ag-voltar:hover { color: var(--beige); }
+
+/* Sucesso */
+.ag-sucesso {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.ag-sucesso-icon { font-size: 3.5rem; margin-bottom: 1rem; }
+
+.ag-sucesso h3 {
+  font-size: 1.6rem;
+  color: var(--white);
+  margin-bottom: 0.75rem;
+}
+
+.ag-sucesso p {
+  color: rgba(202,186,156,0.7);
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+
+/* Fale Comigo WhatsApp */
+.ag-whats-simples {
+  margin-top: 3rem;
+}
+
+.ag-whats-divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  color: rgba(202, 186, 156, 0.3);
+  font-size: 0.85rem;
+}
+.ag-whats-divider::before,
+.ag-whats-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: rgba(202, 186, 156, 0.12);
+}
+
+.ag-whats-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
+}
+.ag-whats-box p {
+  color: rgba(202, 186, 156, 0.55);
+  font-size: 0.95rem;
+  margin: 0;
+  text-align: center;
+}
+
+.btn-whats {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.85rem 2rem;
+  background: #25d366;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.15s;
+}
+.btn-whats:hover {
+  background: #1ebe5c;
+  transform: translateY(-2px);
+}
+
+/* Info bar */
+.contato-info {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(202, 186, 156, 0.1);
+  flex-wrap: wrap;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: rgba(202, 186, 156, 0.65);
+  font-size: 0.9rem;
+}
+
+.info-item span:first-child { font-size: 1.2rem; }
